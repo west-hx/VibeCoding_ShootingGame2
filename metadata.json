@@ -1,0 +1,6 @@
+{
+  "name": "横スクロールシューティング",
+  "description": "多彩な敵、ステージごとのユニークなボス、そして自機のパワーアップシステムを搭載した、本格的な横スクロールシューティングゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
